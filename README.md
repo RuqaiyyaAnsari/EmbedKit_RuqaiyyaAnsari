@@ -4,9 +4,9 @@
 
 ## UART Frame Parser
 
-This project implements a UART frame parser using C. The parser receives data one byte at a time and uses a state machine to identify and process complete frames.
+Implementation of the UART Frame Parser assignment using C.
 
-It also checks the received checksum and handles inter-byte timeouts to recover from incomplete frames.
+The program processes incoming bytes using a state machine, verifies frame checksums and handles inter-byte timeouts. It also demonstrates frame recovery and back-to-back frame reception through test cases.
 
 ## Protocol Format
 
