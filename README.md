@@ -60,4 +60,4 @@ gcc -Wall -std=c99 uart_parser.c -o uart_parser
 
 - Test 1 checksum is 0x02, not 0x22 as given in the problem statement (0x01 ^ 0x03 ^ 0x10 ^ 0x20 ^ 0x30 = 0x02).
 - Test 2 in the problem statement lists 10 timestamps for 9 bytes, so 9 timestamps are used.
-- If LEN is greater than 16, the parser resets and returns -1, as no separate error code is defined.
+- If LEN is greater than 16, the parser resets and returns -1
